@@ -2,6 +2,8 @@
 
 ![Hackflix — movies for hackers, by Happy Hacking Space](assets/banner.png)
 
+English · [Kurmancî](README.kmr.md)
+
 Movies for hackers. Sadly, none of them will teach you to breach the Pentagon by typing fast enough.
 
 ## The list
